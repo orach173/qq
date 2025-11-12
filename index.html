@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>orachNFT — Menu</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <script src="https://unpkg.com/ton-inpage-provider/dist/ton-inpage-provider.min.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header>
+      <button id="backBtn" class="ghost">← Назад</button>
+      <h1>orachNFT</h1>
+      <div class="profile">Детально: <a id="profileLink" href="https://t.me/orachxxx" target="_blank">@orachxxx</a></div>
+    </header>
+
+    <main>
+      <section class="panel">
+        <h2>Меню</h2>
+        <div class="buttons">
+          <button class="btn" id="buyBtn">💎 Купити NFT</button>
+          <button class="btn" id="sellBtn">💸 Продати NFT</button>
+          <button class="btn" id="giftBtn">🎁 Подарувати</button>
+          <button class="btn small" id="connectBtn">🔌 Підключити Telegram Wallet</button>
+        </div>
+      </section>
+
+      <section class="panel" id="outputPanel" aria-live="polite">
+        <h3 id="outTitle">Вибране</h3>
+        <div id="outContent" class="muted">Оберіть дію у меню</div>
+      </section>
+    </main>
+
+    <footer>
+      <small>Реальні TON-транзакції через Ton inpage provider. "Купити" пропонує TON або Stars (через бот @orachnftbot).</small>
+    </footer>
+  </div>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+:root{
+  --bg:#03102a;
+  --card:#072047;
+  --accent:#4ec5ff;
+  --muted:#9fb7d6;
+  --glass: rgba(255,255,255,0.03);
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,Arial,sans-serif;background:linear-gradient(180deg,var(--bg),#001029);color:var(--muted);-webkit-font-smoothing:antialiased}
+.app{max-width:880px;margin:20px auto;padding:16px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+header h1{color:var(--accent);margin:0;font-size:20px}
+.ghost{background:transparent;border:1px solid rgba(255,255,255,0.04);color:var(--muted);padding:8px 10px;border-radius:8px;cursor:pointer}
+.panel{background:linear-gradient(180deg,var(--card), rgba(7,28,64,0.7));padding:16px;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,0.6);margin-bottom:12px}
+.buttons{display:flex;flex-direction:column;gap:10px;padding-top:8px}
+.btn{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.03);padding:12px;border-radius:10px;color:var(--muted);font-size:16px;cursor:pointer;text-align:left}
+.btn.small{padding:8px;font-size:14px}
+.muted{color:var(--muted);font-size:14px}
+footer{text-align:center;color:#6f94b4;margin-top:8px;font-size:13px}
+.profile a{color:var(--accent);text-decoration:none}
+#outContent{padding-top:8px}
+.panel h2, .panel h3{margin:0 0 8px 0;color:var(--accent)}
